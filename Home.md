@@ -1,5 +1,3 @@
-# Kresmer - a network drawing and diagram editor and presentation component
-
 ## Overview (what is that Kresmer?)
  
 OK, "Kresmer" is yet another graphics editor, but a very specialized one. 
