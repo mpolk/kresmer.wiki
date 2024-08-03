@@ -1,5 +1,3 @@
-# Kresmer User Guide
-
 ## Basic Concepts
 
 There are two basic types of objects that Kresmer drawings are built from: **Network Components** (or simply **Components**)
