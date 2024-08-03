@@ -23,3 +23,6 @@ The appearance of the components and links, as well as their its structure, beha
 in the *libraries*. *Kresmer Libraries* are the XML-files containing the definitions of the component- and link- classes. Each component or link
 you place onto the drawing is an instance of some component- or link- class, defined in some libraries. Kresmer provides some "standard" libraries
 you can use. You also may create your own libraries if the "standard" components are not enough for you (see [Kresmer Libraries Authoring Guide](Kresmer-Libraries-Authoring-Guide)).
+
+Kresmer saves drawings in the XML-file with the extension *.kre* using its own format. This format is documented, but you usually don't have to interest
+in its details since it's not likely that you will create *.kre* files manually.
