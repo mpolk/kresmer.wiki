@@ -27,5 +27,5 @@ in its details since it's not likely that you will want to create *.kre* files m
 
 *Kresmer libraries* are stored in XML-files with the extension *.krel*. This format is also documented and you may wish to learn it if you going to author
 kresmer libraries. Standard libraries are distributed with Kresmer. You may keep your own libraries in any folder you wish - you just have to tell Kresmer
-where to find them (in the *Application Settings*). Kresmer also saves the copy all library elements used in the drawing files for the case these library
+where to find them (in the *Application Settings*). Kresmer also saves the copy of all the used library elements in the drawing files for the case these library
 absents in the target system, where the drawing is rendered (unless you switch this function off in the *Application Settings*).
