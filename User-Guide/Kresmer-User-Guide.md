@@ -22,8 +22,7 @@ in the *libraries*. **Kresmer Libraries** are the XML-files containing the defin
 you place onto the drawing is an instance of some component- or link- class, defined in some library. Kresmer provides some "standard" libraries
 you can use. You also may create your own libraries if the "standard" components are not enough for you (see [Kresmer Libraries Authoring Guide](Kresmer-Libraries-Authoring-Guide)).
 
-Kresmer stores drawings in the XML-file with the extension *.kre* using its own format. This format is documented, but you usually don't have to interest
-in its details since it's not likely that you will want to create *.kre* files manually.
+Kresmer stores drawings in the XML-file with the extension *.kre* using its own format. This format is documented, but you probably don't need to worry about the details since it's unlikely you'll want to create *.kre* files manually.
 
 *Kresmer libraries* are stored in XML-files with the extension *.krel*. This format is also documented and you may wish to learn it if you going to author
 kresmer libraries. Standard libraries are distributed with Kresmer. You may keep your own libraries in any folder you wish - you just have to tell Kresmer
