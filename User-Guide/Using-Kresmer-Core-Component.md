@@ -36,7 +36,7 @@ as any other Vue-component and instantiate it in your Vue-template:
     import {ref} from "vue";
     import {KresmerVue} from "kresmer";
 
-    const kresmerVue = ref<KresmerVue>();
+    const kresmerVue = ref<InstanceType<typeof KresmerVue>>();
     const kresmer = kresmerVue.model;
     const drawingData = await (await fetch("https://our.site/drawings/the-drawing-we-need-now.kre")).text();
     kresmer.loadDrawing(drawingData);
@@ -46,6 +46,15 @@ as any other Vue-component and instantiate it in your Vue-template:
     <KresmerVue ref="kresmerVue" :width="w * 0.75" :height="h" />
 </template>
 ```
+
+You also must register the Kresmer plugin in any top-level Vue application that uses Kresmer component:
+```typescript
+import {createApp} from "vue";
+import {kresmerPlugin} from "kresmer";
+
+const myApp = createApp(myApp, {prop1: 0, prop2: {}}).use(kresmerPlugin);
+```
+
 When instantiated this way, *Kresmer component* starts its lifecycle as a Vue-component At setup it creates a plain old
 Javascript object (which its calls *model*) and initializes it with the arguments (props) received from the outer Vue hierarchy.
 The Vue-incarnation of the *Kresmer component* exposes this *model* object as its field of the same name. The you can use
@@ -54,10 +63,10 @@ this *model* for loading the drawing and manipulating the drawing elements just 
 You also may instantiate the *Kresmer component* as a topmost Vue application:
 ```typescript
 import {createApp} from "vue";
-import {KresmerVue} from "kresmer";
+import {KresmerVue, kresmerPlugin} from "kresmer";
 
-const kresmerVue = createApp(KresmerVue, {logicalWidth: 1500, logicalHeight: 1000}).mount("#divKresmer")
-    as InstanceType<KresmerVue>;
+const kresmerVue = createApp(KresmerVue, {logicalWidth: 1500, logicalHeight: 1000}).use(kresmerPlugin).mount("#divKresmer")
+    as InstanceType<typeof KresmerVue>;
 const kresmer = kresmerVue.model;
 const drawingData = await (await fetch("https://our.site/drawings/the-drawing-we-need-now.kre")).text();
 kresmer.loadDrawing(drawingData);
