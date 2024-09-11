@@ -55,9 +55,9 @@ import {kresmerPlugin} from "kresmer";
 const myApp = createApp(myApp, {prop1: 0, prop2: {}}).use(kresmerPlugin);
 ```
 
-When instantiated this way, *Kresmer component* starts its lifecycle as a Vue-component At setup it creates a plain old
-Javascript object (which its calls *model*) and initializes it with the arguments (props) received from the outer Vue hierarchy.
-The Vue-incarnation of the *Kresmer component* exposes this *model* object as its field of the same name. The you can use
+When instantiated this way, *Kresmer component* starts its lifecycle as a Vue-component. At setup it creates a plain old
+Javascript object (which is called *model*) and initializes it with the arguments (props) received from the outer Vue hierarchy.
+The Vue-incarnation of the *Kresmer component* exposes this *model* object as its field of the same name. Then you can use
 this *model* for loading the drawing and manipulating the drawing elements just like in the first case, when you created this object directly.
 
 You also may instantiate the *Kresmer component* as a topmost Vue application:
